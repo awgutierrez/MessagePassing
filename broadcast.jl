@@ -1,3 +1,4 @@
+# example from https://enccs.github.io/julia-for-hpc/MPI/
 using MPI
 MPI.Init()
 
